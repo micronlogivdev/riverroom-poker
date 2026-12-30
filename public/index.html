@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Riverroom · Hold’em practice</title>
+<link rel="stylesheet" href="style.css">
+<header><h1><span>♠</span> Riverroom</h1><nav><button id="guide">Hand guide</button><button id="reset">New session</button></nav></header>
+<main>
+<section>
+<div class="heading"><strong>No-limit Hold’em</strong><small>5 / 10 blinds　·　Play chips</small></div>
+<div class="arena"><div id="felt"></div></div>
+<div id="actions" aria-live="polite"></div>
+</section>
+<aside>
+<div class="heading"><strong>Practice desk</strong><small id="number"></small></div>
+<div id="stats"></div>
+<div class="panel"><small>YOUR HAND</small><h2 id="strength"></h2><div id="analysis"></div></div>
+<div class="heading"><strong>Hand history</strong><select id="history" aria-label="Select a hand"></select></div>
+<div id="log"></div>
+</aside>
+</main>
+<dialog><form method="dialog"><button style="float:right">Close</button></form>
+<h2>Texas Hold’em</h2>
+Use any five of your two cards and the five community cards. Match the current bet to stay in, check for free when possible, or raise to a new total. Fold to give up this pot. The dealer (D) moves clockwise each deal.
+<h3>Strongest to weakest</h3>
+<ol><li>Straight flush · five consecutive cards of one suit</li><li>Four of a kind · four equal ranks</li><li>Full house · three of a kind and a pair</li><li>Flush · five of one suit</li><li>Straight · five consecutive ranks</li><li>Three of a kind</li><li>Two pair</li><li>One pair</li><li>High card</li></ol>
+An ace can be high or low. A royal flush is the highest straight flush. Tied hands split the pot.
+</dialog>
+<script src="engine.js"></script><script src="app.js"></script>
+</html>
