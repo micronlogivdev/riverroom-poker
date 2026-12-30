@@ -1,6 +1,10 @@
 # Riverroom Poker
 
-Play four-handed no-limit Texas Hold’em against three computer opponents in your browser. Free practice chips only. No payments, accounts, API keys or dependencies.
+**Practice only · Simulated money (fake chips) · Three AI players**
+
+Play no-limit Texas Hold’em in your browser against three AI opponents. All chips are free and have no cash value. There are no real-money bets, deposits, withdrawals or prizes.
+
+No account, API key or installation is required.
 
 ## Play
 
